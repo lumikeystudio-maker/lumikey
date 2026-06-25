@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIKEY — Creative Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilolu.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+<body>
+
+    <!-- Pantalla de Carga (Preloader con Video) -->
+<div id="preloader">
+    <div class="video-container-lumik">
+        <!-- autoplay: arranca solo | muted: obligatorio para que los navegadores dejen reproducir solo | playsinline: para celulares -->
+        <video autoplay muted playsinline id="video-loader">
+            <source src="imagen/download.mp4" type="video/mp4">
+            Tu navegador no soporta videos.
+        </video>
+    </div>
+</div>
+
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top navbar-custom-bg">
+        <div class="container-fluid px-md-5">
+            <a class="navbar-brand" href="#inicio">
+                <img src="imagen/logo.png" alt="Lumikey" height="40">
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-4 text-uppercase">
+                    <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+ <!-- Sección Hero en Pantalla Completa con Estrella Corporativa -->
+<header class="hero-section container-fluid mt-5 px-md-5">
+    <div class="row align-items-center min-vh-100 py-5">
+        
+        <!-- Lado Izquierdo: Textos y copies oficiales (Ocupa 7 columnas) -->
+        <div class="col-lg-7 order-2 order-lg-1">
+            <h1 class="hero-title">
+                Transformamos ideas en diseños que <br> <span id="texto-tipeado" class="palabra-animada"></span>
+            </h1>
+            <p class="hero-subtitle mt-4">Diseño gráfico estratégico para marcas que quieren crecer, conectar y destacar.</p>
+            <div class="pilares-lumik mt-4 text-uppercase fw-bold small">
+                <span>Ideas</span> • <span>Diseño</span> • <span>Impacto</span>
+            </div>
+        </div>
+
+        <!-- Lado Derecho: Contenedor de la Estrella del Manual (Ocupa 5 columnas) -->
+        <div class="col-lg-5 order-1 order-lg-2 text-center mt-5 text-lg-center mb-4 mb-lg-0">
+            <div class="contenedor-estrella-lumik">
+                <img src="imagen/k.png" alt="Elemento de marca LUMI.K" class="img-fluid estrella-marca">
+            </div>
+        </div>
+
+    </div>
+</header>
+
+   <section id="servicios" class="container-fluid px-md-5 py-5 border-top border-dark">
+    
+    <div class="row mb-5 pt-4">
+        <div class="col">
+            <span class="subtitulo-seccion text-uppercase">Nuestras Soluciones</span>
+            <h1 class="titulo-seccion text-center mt-2">SERVICIOS</h1>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        
+        <div class="col-md-3">
+            <div class="tarjeta-servicio-lumik">
+                <div class="servicio-contenido">
+                    <span class="servicio-tag text-uppercase mb-3">Branding</span>
+                    <h3 class="servicio-titulo-card">Identidad Visual que comunica tu esencia.</h3>
+                    <p class="servicio-descripcion mt-3">Diseñamos marcas memorables que generan confianza y conectan.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="tarjeta-servicio-lumik">
+                <div class="servicio-contenido">
+                    <span class="servicio-tag text-uppercase mb-3">Web</span>
+                    <h3 class="servicio-titulo-card">Desarrollo Web que impulsa tu negocio.</h3>
+                    <p class="servicio-descripcion mt-3">Creamos sitios web modernos, funcionales y alineados a tu marca.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="tarjeta-servicio-lumik">
+                <div class="servicio-contenido">
+                    <span class="servicio-tag text-uppercase mb-3">Editorial</span>
+                    <h3 class="servicio-titulo-card">Diseño editorial con impacto.</h3>
+                    <p class="servicio-descripcion mt-3">Desarrollamos piezas gráficas, catálogos y manuales de identidad con una estructura profesional que comunica tu esencia de forma estratégica y cautivadora.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="tarjeta-servicio-lumik">
+                <div class="servicio-contenido">
+                    <span class="servicio-tag text-uppercase mb-3">Realidad aumentada</span>
+                    <h3 class="servicio-titulo-card">Tecnología que trasciende lo físico.</h3>
+                    <p class="servicio-descripcion mt-3">Convertimos elementos estáticos en experiencias digitales dinámicas, logrando una interacción inmersiva que conecta profundamente con tu usuario.</p>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+<!-- Sección El Estudio / Nosotros en formato Carrusel Infinito -->
+<section id="nosotros" class="container-fluid px-md-5 py-5 seccion-nosotros-color text-dark overflow-hidden position-relative">
+    
+    <!-- Encabezado de la Sección -->
+    <div class="row mb-5 pt-4">
+        <div class="col-lg-8">
+            <span class="subtitulo-seccion text-uppercase" style="color: #79388D;">Nosotros</span>
+            <h2 class="titulo-seccion mt-2" style="color: #DDB409;">Mentes creativas unidas por una visión estratégica.</h2>
+        </div>
+    </div>
+
+    <!-- Contenedor Principal del Carrusel Swiper -->
+    <div class="swiper swiper-nosotros px-4">
+        <div class="swiper-wrapper">
+            
+            
+            <div class="swiper-slide">
+                <div class="tarjeta-nosotros-lumik">
+                    <div class="perfil-info">
+                        <span class="perfil-rol text-uppercase" >Diseñador de Motion Graphic</span>
+                        <h3 class="perfil-nombre mt-1" >Leydi Ipaz</h3>
+                        <p class="perfil-extracto mt-3">Especialista en dar movimiento y vida a conceptos estáticos, generando experiencias visuales dinámicas que cautivan al espectador.</p>
+                    </div>
+                    <a href="leydi.html" target="_blank" class="btn-cv" >Conoce más de mis proyectos. →</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="tarjeta-nosotros-lumik">
+                    <div class="perfil-info">
+                        <span class="perfil-rol text-uppercase">Diseño Web</span>
+                        <h3 class="perfil-nombre mt-1">​Lina Castañeda</h3>
+                        <p class="perfil-extracto mt-3">Arquitecta de espacios digitales, creando sitios web funcionales, modernos y alineados con la identidad estratégica de cada proyecto.</p>
+                    </div>
+                    <a href="lina.html" target="_blank" class="btn-cv">Conoce más de mis proyectos. →</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="tarjeta-nosotros-lumik">
+                    <div class="perfil-info">
+                        <span class="perfil-rol text-uppercase">Copywriter</span>
+                        <h3 class="perfil-nombre mt-1">Sharone Cuellar</h3>
+                        <p class="perfil-extracto mt-3">Experta en el arte de las palabras, desarrollando narrativas persuasivas que conectan la esencia de la marca con su audiencia.</p>
+                    </div>
+                    <a href="sharone.html" target="_blank" class="btn-cv">Conoce más de mis proyectos. →</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="tarjeta-nosotros-lumik">
+                    <div class="perfil-info">
+                        <span class="perfil-rol text-uppercase">Ilustradorn</span>
+                        <h3 class="perfil-nombre mt-1">Sebastián Yaima</h3>
+                        <p class="perfil-extracto mt-3">Artista visual enfocado en crear conceptos únicos y detallados que dan personalidad y carácter distintivo a cada marca.</p>
+                    </div>
+                    <a href="sebastian.html" target="_blank" class="btn-cv">Conoce más de mis proyectos. →</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="tarjeta-nosotros-lumik">
+                    <div class="perfil-info">
+                        <span class="perfil-rol text-uppercase">Diseño Editorial</span>
+                        <h3 class="perfil-nombre mt-1">​Laura Jiménez</h3>
+                        <p class="perfil-extracto mt-3">Especialista en la creación de piezas editoriales con estructura estratégica, transformando la información en comunicación visual de alto impacto.</p>
+                    </div>
+                    <a href="laura.html" target="_blank" class="btn-cv">Conoce más de mis proyectos. →</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- REEMPLAZO: Añadimos las flechas de navegación a los lados -->
+        <div class="swiper-button-next text-uppercase"></div>
+        <div class="swiper-button-prev text-uppercase"></div>
+    </div>
+
+</section>
+
+<!-- Footer de Cierre de Contacto Centrado -->
+<footer id="contacto" class="container-fluid px-md-5 py-5  seccion-footer-lumik">
+    <div class="row justify-content-center text-center py-5">
+        <div class="col-lg-8">
+            
+            <!-- Tu eslogan oficial del manual más grande y centrado -->
+            <h2 class="eslogan-footer-lumik mb-4">
+                “Tu esencia vibra, nosotros la plasmamos”
+            </h2>
+            <br>
+            <div class="mt-4 mb-5">
+                <a href="hablemos.html" class="btn-hablemos-lumik text-uppercase">
+                    Hablemos
+                </a>
+            </div>
+            <br>
+        </div>
+        <div class="col-md-6 d-flex align-items-end justify-content-md-end">
+                <p class="text-center mb-0">© 2026 LUMI.K Creative Studio. Damos claridad y forma a las ideas.</p>
+            </div>
+    </div>
+</footer>
+    <script>
+    // Lista de palabras que queremos que se escriban una tras otra
+    const palabras = ["iluminan.", "conectan.", "destacan.", "impactan."];
+    let indicePalabra = 0;
+    let indiceLetra = 0;
+    let borrando = false;
+    const contenedorTexto = document.getElementById("texto-tipeado");
+
+    function efectoEscribir() {
+        const palabraActual = palabras[indicePalabra];
+        
+        if (!borrando) {
+            // Añade una letra
+            contenedorTexto.textContent = palabraActual.substring(0, indiceLetra + 1);
+            indiceLetra++;
+            
+            // Si terminó de escribir toda la palabra, espera un momento antes de borrar
+            if (indiceLetra === palabraActual.length) {
+                borrando = true;
+                setTimeout(efectoEscribir, 2000); // Se queda quieta por 2 segundos
+                return;
+            }
+        } else {
+            // Borra una letra
+            contenedorTexto.textContent = palabraActual.substring(0, indiceLetra - 1);
+            indiceLetra--;
+            
+            // Si terminó de borrar, pasa a la siguiente palabra de la lista
+            if (indiceLetra === 0) {
+                borrando = false;
+                indicePalabra = (indicePalabra + 1) % palabras.length;
+            }
+        }
+
+        // Controla la velocidad: más rápido al borrar, velocidad normal al escribir
+        const velocidad = borrando ? 50 : 120;
+        setTimeout(efectoEscribir, velocidad);
+    }
+
+    // Iniciamos la animación una vez que cargue la página
+    window.addEventListener("DOMContentLoaded", () => {
+        // Le damos una pequeña espera inicial para que no choque con el preloader
+        setTimeout(efectoEscribir, 4500); 
+    });
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Script Forzado por Tiempo Exacto para el Preloader -->
+<script>
+    window.addEventListener('load', function() {
+        const preloader = document.getElementById('preloader');
+        
+        // CONFIGURACIÓN: Ajusta al tiempo exacto de tu video (ej. 4 segundos = 4000)
+        const duracionVideo = 8000; 
+
+        function desvanecerPreloader() {
+            preloader.style.opacity = '0';
+            setTimeout(() => {
+                preloader.style.display = 'none';
+            }, 500);
+        }
+
+        setTimeout(function() {
+            desvanecerPreloader();
+        }, duracionVideo);
+    });
+</script>
+
+<!-- Inicializador del Carrusel Infinito con Flechas -->
+<!-- 1. SCRIPTS DE SWIPER (Primero cargamos la librería externa) -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- 2. INICIALIZADOR CORREGIDO (Configura el comportamiento del carrusel) -->
+<script>
+    // Aseguramos que el código se ejecute cuando el HTML esté completamente listo
+    document.addEventListener('DOMContentLoaded', function () {
+        const swiper = new Swiper('.swiper-nosotros', {
+            // CORRECCIÓN: 'slidesPerView' en lugar de 'slicePerView'
+            slidesPerView: 1, 
+            spaceBetween: 24,
+            grabCursor: true,
+            loop: true, 
+
+            // Configuración de las flechas
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            
+            // Esto controla cuántos cuadros se ven y evita que queden gigantes en pantallas grandes
+            breakpoints: {
+                768: {
+                    slidesPerView: 2, /* En tablets se ven 2 cajas */
+                },
+                1024: {
+                    slidesPerView: 3, /* En computadores se ven 3 cajas perfectamente proporcionadas */
+                }
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
